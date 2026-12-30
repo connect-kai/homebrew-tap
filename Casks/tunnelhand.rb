@@ -1,6 +1,6 @@
 cask "tunnelhand" do
-  version "1.0.2"
-  sha256 "df8d2fede42462bcc19798c783ffa26e3c69a1cb84d079ee4da6eeb238842cc9"
+  version "1.0.3"
+  sha256 "d10b626b1583204763704d9eabac5e474b1f4d1a6ce8ae4a044005cf2d6def46"
 
   url "https://github.com/connect-kai/tunnelhand/releases/download/v#{version}/Tunnelhand-#{version}.zip"
   name "Tunnelhand"
